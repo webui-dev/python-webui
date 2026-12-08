@@ -45,7 +45,7 @@ webui.wait()
 
 ## Documentation
 
- - [Online Documentation](https://webui.me/docs/#/python_api)
+ - [Online Documentation](https://webui.me/docs.html#/python)
 
 ## CppCon 2019 Presentation
 
